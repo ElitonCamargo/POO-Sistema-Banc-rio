@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("POO-sistema-bancario")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ccc09465fea0defd8c797a5274431eb9038a8d1c")]
 [assembly: System.Reflection.AssemblyProductAttribute("POO-sistema-bancario")]
 [assembly: System.Reflection.AssemblyTitleAttribute("POO-sistema-bancario")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
